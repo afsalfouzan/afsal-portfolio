@@ -3,7 +3,8 @@ import { motion } from "framer-motion";
 
 export default function About() {
     return (
-        <section id="about" className="py-20 px-6 max-w-4xl mx-auto">
+        <section id="about" className="relative py-10">
+            
             <motion.div
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
